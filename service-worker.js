@@ -1,7 +1,7 @@
 // Keeps the page itself, so that it opens without a network. Never a figure: those come from another address, and the page
 // keeps the last of them itself and says how old they are. vite.config.js fills in the two names.
-const NAME = `page-${"440bb4a7c608"}`
-const FILES = ["./","assets/logo-mark-CsrDq1WK.png","assets/logo-on-light-D2DsXbGn.png","assets/logo-on-dark-CvHld9cu.png","assets/Roboto-Variable-B3covOPw.ttf","assets/logo-mark-on-light-DT6bUoBH.png","assets/Cairo-Variable-gF84A2Tc.ttf","assets/banner-BlqebZql.jpg","assets/banner-phone-Bq4QgAol.jpg","assets/index-Cyj4C1M8.css","assets/index-Dup4hv6Z.js","icon-192.png","icon-32.png","icon-512.png","manifest.webmanifest"]
+const NAME = `page-${"a37933166dcb"}`
+const FILES = ["./","assets/Roboto-Variable-B3covOPw.ttf","assets/Cairo-Variable-gF84A2Tc.ttf","assets/logo-on-dark-CvHld9cu.png","assets/logo-mark-CsrDq1WK.png","assets/banner-BlqebZql.jpg","assets/logo-mark-on-light-DT6bUoBH.png","assets/logo-on-light-D2DsXbGn.png","assets/index-D7Adt9km.css","assets/index-Dk991YDi.js","icon-192.png","icon-32.png","icon-512.png","manifest.webmanifest"]
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
