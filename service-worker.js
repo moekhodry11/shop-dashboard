@@ -1,7 +1,7 @@
 // Keeps the page itself, so that it opens without a network. Never a figure: those come from another address, and the page
 // keeps the last of them itself and says how old they are. vite.config.js fills in the two names.
-const NAME = `page-${"69e9c896c6a2"}`
-const FILES = ["./","assets/favicon-512-EV3kFF6r.png","assets/Roboto-Variable-B3covOPw.ttf","assets/Cairo-Variable-gF84A2Tc.ttf","assets/index-DFroQLbd.css","assets/index-Ai8YVXtU.js","icon-192.png","icon-512.png","manifest.webmanifest"]
+const NAME = `page-${"b9f9d9e754d8"}`
+const FILES = ["./","assets/favicon-512-EV3kFF6r.png","assets/Roboto-Variable-B3covOPw.ttf","assets/Cairo-Variable-gF84A2Tc.ttf","assets/index-Dh3bbmCS.css","assets/index-BBK8SUJ8.js","icon-192.png","icon-512.png","manifest.webmanifest"]
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
